@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Le quiz de la revue – Décembre 2026</title>
+<style>
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:#3D1A0B;color:#000;font-family:"Helvetica Neue",Helvetica,Arial,sans-serif;line-height:1.45}
+.wrap{max-width:620px;margin:0 auto;padding:28px 18px 40px}
+.tag{display:inline-block;background:#FF7900;color:#000;font-weight:800;font-size:11px;letter-spacing:1.8px;text-transform:uppercase;padding:6px 10px}
+h1{color:#fff;font-size:34px;line-height:1.05;letter-spacing:-1px;margin:16px 0 8px;font-weight:900}
+h1 span{color:#FF7900}
+.intro{color:#f0e6df;font-size:16px;margin:0 0 22px}
+fieldset{border:0;margin:0 0 10px;padding:18px;background:#fff}
+legend{float:left;width:100%;padding:0;margin:0 0 12px;font-weight:800;font-size:17px;line-height:1.3;display:flex;gap:12px;align-items:center}
+legend b{flex:none;width:38px;height:38px;border-radius:50%;background:#FF7900;text-align:center;line-height:38px;font-size:18px;font-weight:900}
+.opt{clear:both;display:flex;align-items:center;gap:12px;padding:13px 14px;margin-top:8px;border:2px solid #d9d9d9;cursor:pointer;font-size:16px;font-weight:600}
+.opt:hover{border-color:#000}
+.opt input{width:20px;height:20px;margin:0;accent-color:#FF7900;flex:none}
+.opt:has(input:checked){border-color:#000;background:#FFF1E5}
+.opt:has(input:focus-visible){outline:3px solid #FF7900;outline-offset:2px}
+.id{background:#FF7900;padding:18px;margin-top:10px}
+.id label{display:block;font-weight:900;font-size:17px}
+.id p{margin:4px 0 12px;font-size:14px;font-weight:600}
+.id input{width:100%;font:inherit;font-size:20px;font-weight:800;letter-spacing:2px;text-transform:uppercase;padding:13px 14px;border:2px solid #000;border-radius:0;background:#fff;color:#000}
+.id input:focus-visible{outline:3px solid #000;outline-offset:2px}
+button{display:block;width:100%;margin-top:14px;padding:17px;border:0;border-radius:0;background:#fff;color:#000;font:inherit;font-size:18px;font-weight:900;cursor:pointer}
+button:hover{background:#000;color:#fff}
+button:focus-visible{outline:3px solid #FF7900;outline-offset:3px}
+button[disabled]{opacity:.6;cursor:wait}
+.msg{margin-top:14px;padding:14px 16px;background:#fff;border-left:8px solid #CD3C14;font-weight:700;font-size:15px}
+.msg:empty{display:none}
+.fin{background:#fff;padding:30px 22px;border-left:10px solid #FF7900}
+.fin h2{margin:0 0 8px;font-size:28px;letter-spacing:-.6px;font-weight:900}
+.fin p{margin:0;font-size:16px}
+footer{margin-top:26px;color:#d8c7bc;font-size:12.5px}
+footer b{color:#fff;display:block;font-size:13.5px}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<main class="wrap">
+  <span class="tag">Le quiz du mois</span>
+  <h1>Avez-vous bien suivi <span>décembre&nbsp;?</span></h1>
+
+  <form id="f" novalidate>
+    <p class="intro">Trois questions, une seule bonne réponse à chaque fois. Tout est dans la revue de décembre.</p>
+
+    <fieldset>
+      <legend><b>1</b><span>Combien de rendez-vous terrain la direction a-t-elle tenus en décembre&nbsp;?</span></legend>
+      <label class="opt"><input type="radio" name="q1" value="A"> 12</label>
+      <label class="opt"><input type="radio" name="q1" value="B"> 28</label>
+      <label class="opt"><input type="radio" name="q1" value="C"> 40</label>
+    </fieldset>
+
+    <fieldset>
+      <legend><b>2</b><span>Qu'a ouvert Saga Distribution le 7 décembre&nbsp;?</span></legend>
+      <label class="opt"><input type="radio" name="q2" value="A"> Un shop Orange Énergie</label>
+      <label class="opt"><input type="radio" name="q2" value="B"> Un centre d'appels</label>
+      <label class="opt"><input type="radio" name="q2" value="C"> Une Wi-Fi Zone</label>
+    </fieldset>
+
+    <fieldset>
+      <legend><b>3</b><span>Quel était le dress code du Brunch Premium&nbsp;?</span></legend>
+      <label class="opt"><input type="radio" name="q3" value="A"> Tout en orange</label>
+      <label class="opt"><input type="radio" name="q3" value="B"> Tout en blanc</label>
+      <label class="opt"><input type="radio" name="q3" value="C"> Tenue traditionnelle</label>
+    </fieldset>
+
+    <div class="id">
+      <label for="cuid">Votre CUID</label>
+      <p>Il sert uniquement à retrouver les gagnants. Une seule participation par CUID.</p>
+      <input id="cuid" name="cuid" type="text" inputmode="text" autocomplete="off" autocapitalize="characters" spellcheck="false" maxlength="12" placeholder="Ex. ABCD1234" required>
+    </div>
+
+    <button id="go" type="submit">Envoyer mes réponses</button>
+    <div class="msg" id="msg" role="alert"></div>
+  </form>
+
+  <section class="fin" id="fin" hidden tabindex="-1">
+    <h2>C'est enregistré, merci&nbsp;!</h2>
+    <p>Trois gagnants seront tirés au sort parmi les bonnes réponses et annoncés dans la revue de janvier.</p>
+  </section>
+
+  <footer><b>Direction Commerciale &amp; Expérience Client</b>Orange Burkina Faso · La revue N°02 · Décembre 2026</footer>
+</main>
+
+<script>
+(function(){
+  var URL_API = 'https://ownturgxdgojifvkgqta.supabase.co/rest/v1/quiz_revue_reponses';
+  var CLE = 'sb_publishable_wr-hh5CvvSAbkeg-m7QOiw_3RTI8-Ux';
+  var f = document.getElementById('f'), msg = document.getElementById('msg'),
+      go = document.getElementById('go'), fin = document.getElementById('fin');
+
+  function choix(n){ var e = f.querySelector('input[name="'+n+'"]:checked'); return e ? e.value : null; }
+  function termine(titre){
+    if (titre) fin.querySelector('h2').textContent = titre;
+    f.hidden = true; fin.hidden = false; fin.focus();
+  }
+
+  f.addEventListener('submit', function(ev){
+    ev.preventDefault();
+    msg.textContent = '';
+    var q1 = choix('q1'), q2 = choix('q2'), q3 = choix('q3');
+    var cuid = document.getElementById('cuid').value.replace(/\s+/g,'').toUpperCase();
+    if (!q1 || !q2 || !q3){ msg.textContent = 'Répondez aux trois questions avant d\'envoyer.'; return; }
+    if (!/^[A-Z0-9]{4,12}$/.test(cuid)){
+      msg.textContent = 'Indiquez votre CUID (lettres et chiffres, sans espace), par exemple ABCD1234.';
+      document.getElementById('cuid').focus(); return;
+    }
+    go.disabled = true; go.textContent = 'Envoi en cours…';
+    fetch(URL_API, {
+      method: 'POST',
+      headers: { 'apikey': CLE, 'Authorization': 'Bearer ' + CLE,
+                 'Content-Type': 'application/json', 'Prefer': 'return=minimal' },
+      body: JSON.stringify({ cuid: cuid, q1: q1, q2: q2, q3: q3 })
+    }).then(function(r){
+      if (r.status === 201) { termine(); return; }
+      if (r.status === 409) { termine('Vous avez déjà participé, merci !'); return; }
+      throw new Error('HTTP ' + r.status);
+    }).catch(function(){
+      go.disabled = false; go.textContent = 'Envoyer mes réponses';
+      msg.textContent = 'L\'envoi n\'a pas abouti. Vérifiez votre connexion puis réessayez.';
+    });
+  });
+})();
+</script>
+</body>
+</html>
