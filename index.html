@@ -50,10 +50,10 @@ footer b{color:#fff;display:block;font-size:13.5px}
     <p class="intro">Trois questions, une seule bonne réponse à chaque fois. Tout est dans la revue de novembre – décembre.</p>
 
     <fieldset>
-      <legend><b>1</b><span>Combien de rendez-vous terrain la direction a-t-elle tenus en décembre&nbsp;?</span></legend>
-      <label class="opt"><input type="radio" name="q1" value="A"> 12</label>
-      <label class="opt"><input type="radio" name="q1" value="B"> 28</label>
-      <label class="opt"><input type="radio" name="q1" value="C"> 40</label>
+      <legend><b>1</b><span>Combien de rendez-vous terrain la direction a-t-elle tenus en novembre et décembre&nbsp;?</span></legend>
+      <label class="opt"><input type="radio" name="q1" value="A"> 45</label>
+      <label class="opt"><input type="radio" name="q1" value="B"> 62</label>
+      <label class="opt"><input type="radio" name="q1" value="C"> 80</label>
     </fieldset>
 
     <fieldset>
@@ -116,7 +116,7 @@ footer b{color:#fff;display:block;font-size:13.5px}
       method: 'POST',
       headers: { 'apikey': CLE, 'Authorization': 'Bearer ' + CLE,
                  'Content-Type': 'application/json', 'Prefer': 'return=minimal' },
-      body: JSON.stringify({ cuid: cuid, q1: q1, q2: q2, q3: q3 })
+      body: JSON.stringify({ cuid: cuid, q1: q1, q2: q2, q3: q3, version_quiz: 2 })
     }).then(function(r){
       if (r.status === 201) { termine(); return; }
       if (r.status === 409) { termine('Vous avez déjà participé, merci !'); return; }
